@@ -13,25 +13,29 @@ The list covers journal articles, books and conference papers, newest first. Cit
 Journal Articles (JCR)
 ======
 
-* Cassis, J. P., Gatica, J., Rojas-Morales, N., and Hernández Castellanos, C. (2026). MHMetLib: A new performance indicators library for trajectory and population-based metaheuristics. *Applied Sciences*, 16(7), 3529.
+* Velázquez Cruz, R. F., and Hernández Castellanos, C. I. (2027). Lightly robust solutions for multi-objective generalized consistent vehicle routing problem by means of multi-indicator-based ant colony optimization. *Applied Soft Computing*, 206, 116883.
 
-* Hernández, C., Rodriguez-Fernandez, A. E., Schäpermeier, L., Cuate, O., Trautmann, H., and Schütze, O. (2025). An evolutionary approach for the computation of ϵ-locally optimal solutions for multi-objective multimodal optimization. *IEEE Transactions on Evolutionary Computation*.
+* Segura, C., Rodriguez-Fernandez, A. E., Hernández, C., and Schütze, O. (2026). Fast multi-objective evolutionary algorithms to approximate the set of optimal and nearly optimal solutions. *IEEE Transactions on Evolutionary Computation*. Early access. doi: 10.1109/TEVC.2026.3707993.
+
+* Hernández, C., Rodriguez-Fernandez, A. E., Schäpermeier, L., Cuate, O., Trautmann, H., and Schütze, O. (2026). An evolutionary approach for the computation of ϵ-locally optimal solutions for multi-objective multimodal optimization. *IEEE Transactions on Evolutionary Computation*, 30(4), 1747–1760.
+
+* Cassis, J. P., Gatica, J., Rojas-Morales, N., and Hernández Castellanos, C. (2026). MHMetLib: A new performance indicators library for trajectory and population-based metaheuristics. *Applied Sciences*, 16(7), 3529.
 
 * Rivera, J. A. L., Castellanos, C. I. H., Morales, R., and Cortés, L. A. P. (2025). On the multi-objective hyperparameter optimization of the weighted entropic associative memory. *Scientific Reports*, 15(1), 38772.
 
-* García-Núñez, D., Rodríguez-Vázquez, K., Hernández, C., and Galván, E. (2025). Neuroevolution-based multiobjective algorithm for feature selection and binary classification of DNA microarrays. *Applied Soft Computing*, 113520.
+* García-Núñez, D., Rodríguez-Vázquez, K., Hernández, C., and Galván, E. (2025). Neuroevolution-based multiobjective algorithm for feature selection and binary classification of DNA microarrays. *Applied Soft Computing*, 184, 113520.
 
 * Galindo-Hernández, R., Rodríguez-Vázquez, K., Galán-Vásquez, E., and Hernández Castellanos, C. I. (2025). Online-adjusted evolutionary biclustering algorithm to identify significant modules in gene expression data. *Briefings in Bioinformatics*, 26(1), bbae681.
+
+* Rodriguez-Fernandez, A. E., Schäpermeier, L., Hernández, C., Kerschke, P., Trautmann, H., and Schütze, O. (2025). Finding ϵ-locally optimal solutions for multi-objective multimodal optimization. *IEEE Transactions on Evolutionary Computation*, 29(5), 2019–2031.
 
 * Schütze, O., Rodríguez-Fernandez, A. E., Segura, C., and Hernández, C. (2025). Finding the set of nearly optimal solutions of a multiobjective optimization problem. *IEEE Transactions on Evolutionary Computation*, 29(1), 145–157.
 
 * Lara Moreno, Y., and Hernández Castellanos, C. I. (2024). A hierarchical approach to a tri-objective portfolio optimization problem considering an ESG index. *Mathematics*, 12(19), 3145.
 
-* Rodriguez-Fernandez, A. E., Schäpermeier, L., Hernández, C., Kerschke, P., Trautmann, H., and Schütze, O. (2024). Finding ϵ-locally optimal solutions for multi-objective multimodal optimization. *IEEE Transactions on Evolutionary Computation*. doi: 10.1109/TEVC.2024.3458855.
-
 * López-Ruiz, S., Hernández-Castellanos, C. I., and Rodríguez-Vázquez, K. (2024). Multi-objective optimization of neural network with stochastic directed search. *Expert Systems with Applications*, 237, 121535.
 
-* Enríquez-Zárate, J., Gómez-Peñate, S., Hernández, C., Villarreal-Valderrama, F., Velázquez, R., and Trujillo, L. (2023). Optimization of vibration control using a hybrid scheme with sliding-mode and positive position feedback. *Optimal Control Applications and Methods*.
+* Enríquez-Zárate, J., Gómez-Peñate, S., Hernández, C., Villarreal-Valderrama, F., Velázquez, R., and Trujillo, L. (2024). Optimization of vibration control using a hybrid scheme with sliding-mode and positive position feedback. *Optimal Control Applications and Methods*, 45(3), 1030–1044.
 
 * Hernández Castellanos, C. I., Ober-Blöbaum, S., and Peitz, S. (2020). Explicit multiobjective model predictive control for nonlinear systems under uncertainty. *International Journal of Robust and Nonlinear Control*, 30(17), 7593–7618.
 
@@ -77,6 +81,8 @@ Books and Book Chapters
 
 International Conference Papers
 ======
+
+* Calvillo-Rodríguez, J., Hernández-Castellanos, C., and Rodríguez-Vázquez, K. (2026). Adaptive topological immunization: A cost-aware deep reinforcement learning framework for epidemic containment. In *Artificial Intelligence – COMIA 2026*, Communications in Computer and Information Science (pp. 693–706). Springer.
 
 * Rodriguez-Fernandez, A. E., Hernández Castellanos, C. I., and Schütze, O. (2025). On the approximation of the entire Pareto front of a constrained multi-objective optimization problem. In *International Conference on Evolutionary Multi-Criterion Optimization* (pp. 85–98). Springer Nature Singapore.
 

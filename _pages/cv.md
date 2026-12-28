@@ -14,15 +14,15 @@ The full CV is available for download in [English](../files/CIHC_CV_2610_en.pdf)
 
 Education
 ======
-* Ph.D. in Computer Science, CINVESTAV-IPN, 2017. Thesis on set-oriented methods for multi-objective optimization, advised by Oliver Schütze. [Thesis](https://www.cs.cinvestav.mx/tesisgraduados/2017/resumenCarlosHdez.html)
+* Ph.D. in Computer Science, [CINVESTAV-IPN](https://www.cinvestav.mx/), 2017. Thesis on set-oriented methods for multi-objective optimization, advised by Oliver Schütze. [Thesis](https://www.cs.cinvestav.mx/tesisgraduados/2017/resumenCarlosHdez.html)
 * M.Sc. in Computer Science, CINVESTAV-IPN, 2013. Thesis on cell mapping for global multi-objective optimization, advised by Oliver Schütze. [Thesis](https://www.cs.cinvestav.mx/tesisgraduados/2013/resumenCarlosHernandez.html)
-* B.Eng. in Computer Systems Engineering, Instituto Tecnológico de Tepic, 2011.
+* B.Eng. in Computer Systems Engineering, [Instituto Tecnológico de Tepic](https://www.tepic.tecnm.mx/), 2011.
 
 Work Experience
 ======
-* Associate Researcher, Department of Computer Science, IIMAS-UNAM, 2021–present.
+* Associate Researcher, Department of Computer Science, [IIMAS-UNAM](https://www.iimas.unam.mx/), 2021–present.
 * Postdoctoral Researcher, Department of Computer Science, CINVESTAV-IPN, 2020.
-* Postdoctoral Researcher, Department of Engineering, University of Oxford, 2018–2019. Advisor: Sina Ober-Blöbaum.
+* Postdoctoral Researcher, [Department of Engineering Science, University of Oxford](https://eng.ox.ac.uk/), 2018–2019. Advisor: Sina Ober-Blöbaum.
 
 Research Projects
 ======
@@ -54,8 +54,8 @@ Academic Roles
 
 Peer Review
 ======
-* 90 reviews for 15 journals and research projects, verified on [ORCID](https://orcid.org/0000-0003-4303-6866) (February 2026).
-* Most reviews: IEEE Transactions on Evolutionary Computation (31), Engineering Optimization (15), Mathematics (10), Mathematical and Computational Applications (6), IEEE Transactions on Emerging Topics in Computational Intelligence (5), Swarm and Evolutionary Computation (5).
+* 103 reviews for 18 journals, verified on [ORCID](https://orcid.org/0000-0003-4303-6866) (December 2026).
+* Most reviews: IEEE Transactions on Evolutionary Computation (39), Engineering Optimization (15), Mathematics (10), Mathematical and Computational Applications (6), Swarm and Evolutionary Computation (6), IEEE Transactions on Emerging Topics in Computational Intelligence (5).
 
 Supervision
 ======
@@ -66,5 +66,5 @@ Supervision
 Publications and Citations
 ======
 * Full list on the [publications page](../publications/), [Google Scholar](https://scholar.google.com/citations?user=nMMBg2gAAAAJ) and [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57190253793).
-* 17 JCR articles, 7 articles in other journals, 2 Springer monographs, 2 book chapters, 14 international conference papers.
-* Google Scholar (October 2026): 787 citations, h-index 15, i10-index 21.
+* 19 JCR articles, 7 articles in other journals, 2 Springer monographs, 2 book chapters, 15 international conference papers.
+* Google Scholar (December 2026): 813 citations, h-index 15, i10-index 22.

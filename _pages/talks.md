@@ -11,7 +11,7 @@ author_profile: true
 Invited Talks and Outreach
 ======
 
-* Hacia la toma de decisiones secuenciales multiobjetivo. 20.º Aniversario del Departamento de Computación, CINVESTAV-IPN, Seminar. September 2026.
+* Hacia la toma de decisiones secuenciales multiobjetivo. 20.º Aniversario del Departamento de Computación, CINVESTAV-IPN, Seminar. September 2026. [Video](https://www.youtube.com/watch?v=Ozly3mKIcdI)
 
 * Una serie de decisiones afortunadas: los algoritmos de elegir bien. Conversa Matemágico, IIMAS-UNAM, Talk. September 2026.
 
